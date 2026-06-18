@@ -1,0 +1,41 @@
+general:
+  name: UniPax Corr.
+layout:
+  facilities:
+  - name: 106-Hangar
+    size: Industrial
+    desc: Large ship hangar. Disused.
+    auth: ''
+  - name: 103-Maintenance
+    size: Medium
+    desc: Workshop equipped for vehicle repair.
+    auth: '8301'
+  - name: 107-Hallway
+    size: Medium
+    desc: Hallway connecting facilities.
+    auth: '9759'
+  - name: 108-FlightLogistics
+    size: Medium
+    desc: Administration/Logistics centre for the central ship hangar.
+    auth: ''
+  - name: 109-FlightControl
+    size: Small
+    desc: Small control room for flight control.
+    auth: ''
+  doors:
+  - a: 106-Hangar
+    b: 107-Hallway
+    id: d106-107
+    open: False
+  - a: 106-Hangar
+    b: 103-Maintenance
+    id: d103-106
+    open: True
+  - a: 107-Hallway
+    b: 108-FlightLogistics
+    id: d107-108
+    open: True
+  - a: 107-Hallway
+    b: 109-FlightControl
+    id: d107-109
+    open: False
