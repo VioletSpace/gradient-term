@@ -1,0 +1,158 @@
+general:
+  name: Floor 1 - Reception & Habitation
+layout:
+  facilities:
+  - name: 22B-Reception
+    size: Human
+    desc: Desk with computer terminal. Breathable atmosphere. Gravity.
+    auth: ''
+  - name: 22A-VisitorsDock
+    size: Industrial
+    desc: Hangar. Gravity and breathable atmosphere beyond airlock. Docking arm for guiding ships inside
+    auth: ''
+  - name: 22C-LiftToFloor2
+    size: Human
+    desc: Breathable atmosphere. Gravity.
+    auth: ''
+  - name: 22D-MeetingRoomA
+    size: Human
+    desc: Breathable atmosphere. Gravity.
+    auth: ''
+  - name: 22E-MeetingRoomB
+    size: Human
+    desc: Breathable atmosphere. Gravity.
+    auth: ''
+  - name: 22F-Cafeteria
+    size: Human
+    desc: Cofee maschine. Breathable atmosphere. Gravity.
+    auth: ''
+  - name: 22G-Kitchen
+    size: Human
+    desc: Stoves, ovens, freezer. Breathable atmosphere. Gravity.
+    auth: ''
+  - name: 22H-GiftShop
+    size: Human
+    desc: Breathable atmosphere. Gravity.
+    auth: ''
+  - name: 22I-Apartments
+    size: Human
+    desc: Room Service active. Breathable atmosphere. Gravity.
+    auth: ''
+  - name: 22J-Infirmary
+    size: Human
+    desc: Breathable atmosphere. Gravity.
+    auth: ''
+  - name: H22-Hallway
+    size: Human
+    desc: Breathable atmosphere. Gravity.
+    auth: ''
+  - name: 23A-SecurityCheckpointBravo
+    size: Human
+    desc: Weapon Scanners, automated security system. Breathable atmosphere. Gravity.
+    auth: '8857'
+  - name: 23B-MainOffice
+    size: Human
+    desc: Water Dispenser. Breathable atmosphere. Gravity.
+    auth: ''
+  - name: 23C-EscapePodBay
+    size: Human
+    desc: 11 escape pods, with each 3 cropods. Breathable atmosphere. Gravity.
+    auth: '8857'
+  - name: 23D-LiftToFloor4&6
+    size: Human
+    desc: Breathable atmosphere. Gravity.
+    auth: ''
+  - name: 23E-SecurityCheckpointAlpha
+    size: Human
+    desc: Weapon Scanners, automated security system. Breathable atmosphere. Gravity.
+    auth: '8857'
+  - name: 23F-Storage
+    size: Human
+    desc: Breathable atmosphere. Gravity.
+    auth: ''
+  - name: 23G-EmployeeRecCentre
+    size: Human
+    desc: Water Dispenser. Breathable atmosphere. Gravity.
+    auth: ''
+  - name: H23-Hallway
+    size: Human
+    desc: Breathable atmosphere. Gravity.
+    auth: ''
+  doors:
+  - a: 22A-VisitorsDock
+    b: 22B-Reception
+    id: bulkhead:22A-22B
+    open: True
+  - a: 23E-SecurityCheckpointAlpha
+    b: 22B-Reception
+    id: bulkhead:23E-22B
+    open: True
+  - a: 23E-SecurityCheckpointAlpha
+    b: H23-Hallway
+    id: bulkhead:23E-H23
+    open: False
+  - a: 22B-Reception
+    b: H22-Hallway
+    id: bulkhead:22B-H22
+    open: True
+  - a: 22C-LiftToFloor2
+    b: H22-Hallway
+    id: bulkhead:22C-H22
+    open: True
+  - a: 22F-Cafeteria
+    b: 23A-SecurityCheckpointBravo
+    id: bulkhead:22F-23A
+    open: True
+  - a: H23-Hallway
+    b: 23A-SecurityCheckpointBravo
+    id: bulkhead:H23-23A
+    open: False
+  - a: 23B-MainOffice
+    b: 23C-EscapePodBay
+    id: bulkhead:23B-23C
+    open: False
+  - a: 22I-Apartments
+    b: 22J-Infirmary
+    id: bulkhead:22I-22J
+    open: False
+  - a: 22I-Apartments
+    b: H22-Hallway
+    id: door:22I-H22
+    open: True
+  - a: 22D-MeetingRoomA
+    b: H22-Hallway
+    id: door:22D-H22
+    open: True
+  - a: 22E-MeetingRoomB
+    b: H22-Hallway
+    id: door:22E-H22
+    open: True
+  - a: 22F-Cafeteria
+    b: H22-Hallway
+    id: door:22F-H22
+    open: True
+  - a: 22F-Cafeteria
+    b: 22G-Kitchen
+    id: door:22F-22G
+    open: True
+  - a: 23B-MainOffice
+    b: H23-Hallway
+    id: door:23B-H23B
+    open: True
+  - a: 22B-Reception
+    b: 22H-GiftShop
+    id: door:22B-22H
+    open: True
+  - a: 23G-EmployeeRecCentre
+    b: H23-Hallway
+    id: door:23G-H23
+    open: True
+  - a: 23F-Storage
+    b: H23-Hallway
+    id: door:23F-H23
+    open: True
+  - a: 23D-LiftToFloor4&6
+    b: H23-Hallway
+    id: door:23G-H23
+    open: True
+  
