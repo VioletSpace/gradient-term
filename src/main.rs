@@ -56,7 +56,10 @@ struct Facility {
     name: String,
     size: String,
     desc: String,
-    auth: String
+    auth: String,
+    grav: f64,
+    natm: Vec<String>,
+    patm: Vec<f64>
 }
 
 

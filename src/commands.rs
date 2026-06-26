@@ -185,12 +185,22 @@ impl Command {
                 return;
             }
         }
-
+        
         out(&format!(
-            "INFORMATION \"{}\"\n\nDESCRIPTION\n    {}\n",
+            "INFORMATION \"{}\"\n\nDESCRIPTION\n    {}\n\n GRAVITY\n {}\n\n",
             fac,
-            f.desc
+            f.desc,
+            f.grav
         ));
+        out(&format!("ATMOSPHERE COMPOSITION \n"));
+        for (i, names) in f.natm.iter().enumerate() {
+            let val = f.patm[i];
+                out(&format!("{names}:{val} \n"));
+            
+        };
+
+        out(&format!("\n"));
+
         let doors = state.layout.get_doors(fac);
         if doors.len() > 0 {
             out("\nDOORS\n");

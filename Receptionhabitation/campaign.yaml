@@ -4,80 +4,137 @@ layout:
   facilities:
   - name: 22B-Reception
     size: Human
-    desc: Desk with computer terminal. Breathable atmosphere. Gravity.
+    desc: Desk with computer terminal.
     auth: ''
+    grav: 0.8
+    natm: ["Pressure[kPa]", "N2[%]", "O2[%]"]
+    patm: [101.3, 79, 21]
   - name: 22A-VisitorsDock
     size: Industrial
     desc: Hangar. Gravity and breathable atmosphere beyond airlock. Docking arm for guiding ships inside
     auth: ''
+    grav: 0
+    natm: ["Pressure[kPa]"]
+    patm: [0]
   - name: 22C-LiftToFloor2
     size: Human
-    desc: Breathable atmosphere. Gravity.
+    desc: Can hold up to 6 people but no large industrial equipment.
     auth: ''
+    grav: 0.8
+    natm: ["Pressure[kPa]", "N2[%]", "O2[%]"]
+    patm: [101.3, 79, 21]
   - name: 22D-MeetingRoomA
     size: Human
-    desc: Breathable atmosphere. Gravity.
+    desc: Refreshments and snacks on the table.
     auth: ''
+    grav: 0.8
+    natm: ["Pressure[kPa]", "N2[%]", "O2[%]"]
+    patm: [101.3, 79, 21]
   - name: 22E-MeetingRoomB
     size: Human
-    desc: Breathable atmosphere. Gravity.
+    desc: Refreshments and snacks on the table.
     auth: ''
+    grav: 0.8
+    natm: ["Pressure[kPa]", "N2[%]", "O2[%]"]
+    patm: [101.3, 79, 21]
   - name: 22F-Cafeteria
     size: Human
-    desc: Cofee maschine. Breathable atmosphere. Gravity.
+    desc: Cofee maschine broken. 
     auth: ''
+    grav: 0.8
+    natm: ["Pressure[kPa]", "N2[%]", "O2[%]"]
+    patm: [101.3, 79, 21]
   - name: 22G-Kitchen
     size: Human
-    desc: Stoves, ovens, freezer. Breathable atmosphere. Gravity.
+    desc: Stoves, ovens, freezer. 
     auth: ''
+    grav: 0.8
+    natm: ["Pressure[kPa]", "N2[%]", "O2[%]"]
+    patm: [101.3, 79, 21]
   - name: 22H-GiftShop
     size: Human
-    desc: Breathable atmosphere. Gravity.
+    desc: Calming music playlist running on speakers.
     auth: ''
+    grav: 0.8
+    natm: ["Pressure[kPa]", "N2[%]", "O2[%]"]
+    patm: [101.3, 79, 21]
   - name: 22I-Apartments
     size: Human
-    desc: Room Service active. Breathable atmosphere. Gravity.
+    desc: Room Service active. 
     auth: ''
+    grav: 0.8
+    natm: ["Pressure[kPa]", "N2[%]", "O2[%]"]
+    patm: [101.3, 79, 21]
   - name: 22J-Infirmary
     size: Human
-    desc: Breathable atmosphere. Gravity.
+    desc: Autodoc currently offline.
     auth: ''
+    grav: 0.8
+    natm: ["Pressure[kPa]", "N2[%]", "O2[%]"]
+    patm: [101.3, 79, 21]
   - name: H22-Hallway
     size: Human
-    desc: Breathable atmosphere. Gravity.
+    desc: 
     auth: ''
+    grav: 0.8
+    natm: ["Pressure[kPa]", "N2[%]", "O2[%]"]
+    patm: [101.3, 79, 21]
   - name: 23A-SecurityCheckpointBravo
     size: Human
-    desc: Weapon Scanners, automated security system. Breathable atmosphere. Gravity.
+    desc: Weapon Scanners, automated security system.
     auth: '8857'
+    grav: 0.8
+    natm: ["Pressure[kPa]", "N2[%]", "O2[%]"]
+    patm: [101.3, 79, 21]
   - name: 23B-MainOffice
     size: Human
-    desc: Water Dispenser. Breathable atmosphere. Gravity.
+    desc: Water Dispenser.
     auth: ''
+    grav: 0.8
+    natm: ["Pressure[kPa]", "N2[%]", "O2[%]"]
+    patm: [101.3, 79, 21]
   - name: 23C-EscapePodBay
     size: Human
-    desc: 11 escape pods, with each 3 cropods. Breathable atmosphere. Gravity.
+    desc: 11 escape pods, with each 3 cropods, fully intact.
     auth: '8857'
+    grav: 0.8
+    natm: ["Pressure[kPa]", "N2[%]", "O2[%]"]
+    patm: [101.3, 79, 21]
   - name: 23D-LiftToFloor4&6
     size: Human
-    desc: Breathable atmosphere. Gravity.
+    desc: Large cargo lift.
     auth: ''
+    grav: 0.8
+    natm: ["Pressure[kPa]", "N2[%]", "O2[%]"]
+    patm: [101.3, 79, 21]
   - name: 23E-SecurityCheckpointAlpha
     size: Human
-    desc: Weapon Scanners, automated security system. Breathable atmosphere. Gravity.
+    desc: Weapon Scanners, automated security system. 
     auth: '8857'
+    grav: 0.8
+    natm: ["Pressure[kPa]", "N2[%]", "O2[%]"]
+    patm: [101.3, 79, 21]
   - name: 23F-Storage
     size: Human
-    desc: Breathable atmosphere. Gravity.
+    desc: 
     auth: ''
+    grav: 0.8
+    natm: ["Pressure[kPa]", "N2[%]", "O2[%]"]
+    patm: [101.3, 79, 21]
   - name: 23G-EmployeeRecCentre
     size: Human
-    desc: Water Dispenser. Breathable atmosphere. Gravity.
+    desc: Water Dispenser. 
     auth: ''
+    grav: 0.8
+    natm: ["Pressure[kPa]", "N2[%]", "O2[%]"]
+    patm: [101.3, 79, 21]
   - name: H23-Hallway
     size: Human
-    desc: Breathable atmosphere. Gravity.
+    desc: 
     auth: ''
+    grav: 0.8
+    natm: ["Pressure[kPa]", "N2[%]", "O2[%]"]
+    patm: [101.3, 79, 21]
   doors:
   - a: 22A-VisitorsDock
     b: 22B-Reception
